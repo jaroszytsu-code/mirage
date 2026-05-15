@@ -21,4 +21,4 @@ Nie musisz instalować dodatkowego oprogramowania. Wystarczy przeglądarka!
 ## Zespół
 - UI/UX designer - Krzysztof Sz.
 - Frontend developer - Krzysztof Sz.
-Backend developer - Krzysztof Sz.
+- Backend developer - Krzysztof Sz.
